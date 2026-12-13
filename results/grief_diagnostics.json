@@ -1,0 +1,551 @@
+[
+  {
+    "pulsar": "J0437-4715",
+    "cand_freq_cpd": 0.013246721254725917,
+    "cand_period_days": 75.49037839406779,
+    "full_chi2_at_cand_freq": 34.147006629264524,
+    "full_amp_ns": 167.53991979305894,
+    "full_phase_rad": 1.1545459246544565,
+    "clean_spectrum_diagnostics": {
+      "mean_chi2": 5.1638590093557,
+      "median_chi2": 1.38498524353993,
+      "frac_gt_10": 0.19875776397515527,
+      "top5_peaks": [
+        {
+          "period_days": 75.49037839406779,
+          "chi2": 34.14700662926452
+        },
+        {
+          "period_days": 76.3199429918048,
+          "chi2": 32.65279553696779
+        },
+        {
+          "period_days": 77.1679423583804,
+          "chi2": 27.888675219842796
+        },
+        {
+          "period_days": 68.0893609044533,
+          "chi2": 27.615324909313177
+        },
+        {
+          "period_days": 74.67865389520685,
+          "chi2": 25.667495895756705
+        }
+      ]
+    },
+    "refined_peak": {
+      "refined_freq_cpd": 0.013200645702535565,
+      "refined_period_days": 75.75387011621115,
+      "refined_chi2": 34.83418306652544,
+      "refined_amp_ns": 168.78013244951725,
+      "venus_period_diff_pct": 66.28681220100883,
+      "venus_freq_diff_bins": 15.192937356471221,
+      "nanograv_avg_white_res_chi2": 0.36565431550003596
+    },
+    "whitened_normality": {
+      "excess_kurtosis": 3.220393191951631,
+      "max_abs_z": 4.559943041349964,
+      "n_epochs_gt_4sigma": 1
+    },
+    "jackknife": {
+      "drop_top_1": {
+        "chi2_at_cand_freq": 33.07327044063165,
+        "ls_max_chi2": 33.07327044063165
+      },
+      "drop_top_3": {
+        "chi2_at_cand_freq": 27.49417098883245,
+        "ls_max_chi2": 27.989380887134487
+      },
+      "drop_top_5": {
+        "chi2_at_cand_freq": 24.55164911659626,
+        "ls_max_chi2": 24.551649116596273
+      }
+    },
+    "chromatic_split": {
+      "freq_mhz_min": 1305.384308858089,
+      "freq_mhz_median": 2776.883862516754,
+      "freq_mhz_max": 3339.8943360189032,
+      "low_band": {
+        "n_epochs": 54,
+        "mean_freq_mhz": 1815.8416366786996,
+        "chi2_at_cand_freq": 3.620572031350028,
+        "amp_ns": 105.00150673079044,
+        "phase_rad": 1.027094098696635
+      },
+      "high_band": {
+        "n_epochs": 55,
+        "mean_freq_mhz": 2932.761510676396,
+        "chi2_at_cand_freq": 30.35697741238837,
+        "amp_ns": 185.33784518735118,
+        "phase_rad": 1.1609475167976442
+      }
+    },
+    "time_split": {
+      "first_half": {
+        "n_epochs": 52,
+        "mjd_range": [
+          57221.64792348084,
+          57934.73507305826
+        ],
+        "chi2_at_cand_freq": 34.39807352296554,
+        "amp_ns": 214.24303774153898,
+        "phase_rad": 1.003605396540094
+      },
+      "second_half": {
+        "n_epochs": 57,
+        "mjd_range": [
+          58248.82875993828,
+          58957.9266265444
+        ],
+        "chi2_at_cand_freq": 0.785574387094631,
+        "amp_ns": 28.650956892470152,
+        "phase_rad": 2.5194165864867566
+      }
+    },
+    "four_quarter_coherence": [
+      {
+        "quarter": "Q2",
+        "n_epochs": 40,
+        "mjd_range": [
+          57655.71759949673,
+          58089.78727551262
+        ],
+        "chi2_at_refined_freq": 7.4308852519266715,
+        "amp_ns": 217.41657991073635,
+        "phase_rad": 1.0057659177004337
+      },
+      {
+        "quarter": "Q4",
+        "n_epochs": 44,
+        "mjd_range": [
+          58523.85695152851,
+          58957.9266275444
+        ],
+        "chi2_at_refined_freq": 2.1696173951071427,
+        "amp_ns": 51.6398290769819,
+        "phase_rad": 1.9768191060171207
+      }
+    ],
+    "joint_reml_gain": {
+      "gp_only_logml": 1466.6928062006143,
+      "gp_plus_sinusoid_logml": 1493.2879870069348,
+      "delta_logml": 26.595180806320514,
+      "two_delta_logml": 53.19036161264103
+    },
+    "kernel_robustness": {
+      "matern32_chi2_at_refined_freq": 34.83418306652544,
+      "matern32_reml_logml": 1466.6928062006143,
+      "matern12": {
+        "reml_logml": 1482.5202297632998,
+        "chi2_at_refined_freq": 13.88465409000259,
+        "efac": 0.9363218570345312,
+        "equad_ns": 30.671834975576143,
+        "amp_red_ns": 121.59027215695298,
+        "tau_red_days": 10.661097917675134
+      },
+      "powerlaw_60mode": {
+        "reml_logml": 1482.2335508932133,
+        "chi2_at_refined_freq": 14.102209025484985,
+        "efac": 0.9318135263268768,
+        "equad_ns": 32.397245571545746,
+        "amp_yr_ns": 18.69138858045684,
+        "gamma": 0.2
+      }
+    },
+    "per_pulsar_parametric_gp_null": {
+      "n_nulls": 200,
+      "median": 8.349625302566238,
+      "p99": 17.064890961972292,
+      "max": 25.069344569156677
+    },
+    "per_pulsar_whitened_perm_null": {
+      "n_nulls": 200,
+      "median": 8.385785361153296,
+      "p99": 16.70441129449055,
+      "max": 21.631157633584635
+    },
+    "per_pulsar_phase_scrambled_ls_null": {
+      "n_nulls": 200,
+      "median": 14.18590908918477,
+      "p99": 24.690381996022456,
+      "max": 27.404135675070968
+    }
+  },
+  {
+    "pulsar": "J1012+5307",
+    "cand_freq_cpd": 0.0044545682285038355,
+    "cand_period_days": 224.48864821537865,
+    "full_chi2_at_cand_freq": 36.6250732887055,
+    "full_amp_ns": 470.8619154595713,
+    "full_phase_rad": 0.7873154390769013,
+    "clean_spectrum_diagnostics": {
+      "mean_chi2": 1.140800953333597,
+      "median_chi2": 0.4962404559726516,
+      "frac_gt_10": 0.011695906432748537,
+      "top5_peaks": [
+        {
+          "period_days": 224.48864821537865,
+          "chi2": 36.6250732887055
+        },
+        {
+          "period_days": 222.28942168311102,
+          "chi2": 34.61254936229037
+        },
+        {
+          "period_days": 226.73182579541484,
+          "chi2": 24.25653211534714
+        },
+        {
+          "period_days": 220.13286701713187,
+          "chi2": 22.743064202231004
+        },
+        {
+          "period_days": 202.4556427916493,
+          "chi2": 12.056826243638827
+        }
+      ]
+    },
+    "refined_peak": {
+      "refined_freq_cpd": 0.004470433930267546,
+      "refined_period_days": 223.6919313871063,
+      "refined_chi2": 37.64956892872069,
+      "refined_amp_ns": 473.2919888062843,
+      "venus_period_diff_pct": 0.449071705463565,
+      "venus_freq_diff_bins": 0.11388029834503177,
+      "nanograv_avg_white_res_chi2": 0.3821394317143861
+    },
+    "whitened_normality": {
+      "excess_kurtosis": 1.7945614996779788,
+      "max_abs_z": 5.44925714088628,
+      "n_epochs_gt_4sigma": 1
+    },
+    "jackknife": {
+      "drop_top_1": {
+        "chi2_at_cand_freq": 36.92432768152727,
+        "ls_max_chi2": 36.92432768152724
+      },
+      "drop_top_3": {
+        "chi2_at_cand_freq": 36.44786054727223,
+        "ls_max_chi2": 36.44786054727221
+      },
+      "drop_top_5": {
+        "chi2_at_cand_freq": 37.350445196455986,
+        "ls_max_chi2": 37.35044519645599
+      }
+    },
+    "chromatic_split": {
+      "freq_mhz_min": 753.5986029245454,
+      "freq_mhz_median": 1316.2721860736642,
+      "freq_mhz_max": 1726.6973810429502,
+      "low_band": {
+        "n_epochs": 323,
+        "mean_freq_mhz": 857.7419528238206,
+        "chi2_at_cand_freq": 31.095719090482106,
+        "amp_ns": 435.7964386937288,
+        "phase_rad": 0.8121271545340142
+      },
+      "high_band": {
+        "n_epochs": 324,
+        "mean_freq_mhz": 1472.6608987561074,
+        "chi2_at_cand_freq": 15.877678362544321,
+        "amp_ns": 592.0211451359985,
+        "phase_rad": 0.7155566893652329
+      }
+    },
+    "time_split": {
+      "first_half": {
+        "n_epochs": 273,
+        "mjd_range": [
+          53267.35935334882,
+          56102.772788729395
+        ],
+        "chi2_at_cand_freq": 14.972370261322832,
+        "amp_ns": 461.1238044183429,
+        "phase_rad": 1.008789939554005
+      },
+      "second_half": {
+        "n_epochs": 374,
+        "mjd_range": [
+          56130.69341436181,
+          58939.973230779404
+        ],
+        "chi2_at_cand_freq": 23.20318878623042,
+        "amp_ns": 486.39046947042107,
+        "phase_rad": 0.6611686432760522
+      }
+    },
+    "four_quarter_coherence": [
+      {
+        "quarter": "Q1",
+        "n_epochs": 131,
+        "mjd_range": [
+          53267.35935334882,
+          54685.512822956465
+        ],
+        "chi2_at_refined_freq": 10.344360473709916,
+        "amp_ns": 603.7739406849465,
+        "phase_rad": 0.6356514389264364
+      },
+      {
+        "quarter": "Q2",
+        "n_epochs": 142,
+        "mjd_range": [
+          54685.512822956465,
+          56103.666292564114
+        ],
+        "chi2_at_refined_freq": 6.788191428151432,
+        "amp_ns": 399.69205250166874,
+        "phase_rad": 1.0191796010798335
+      },
+      {
+        "quarter": "Q3",
+        "n_epochs": 201,
+        "mjd_range": [
+          56103.666292564114,
+          57521.819762171755
+        ],
+        "chi2_at_refined_freq": 8.65278344884926,
+        "amp_ns": 304.0962581691479,
+        "phase_rad": 0.974447032337989
+      },
+      {
+        "quarter": "Q4",
+        "n_epochs": 173,
+        "mjd_range": [
+          57521.819762171755,
+          58939.973231779404
+        ],
+        "chi2_at_refined_freq": 18.148509961882688,
+        "amp_ns": 697.4566066949768,
+        "phase_rad": 0.7016100528813382
+      }
+    ],
+    "joint_reml_gain": {
+      "gp_only_logml": 8195.859078877415,
+      "gp_plus_sinusoid_logml": 8221.09612240901,
+      "delta_logml": 25.23704353159519,
+      "two_delta_logml": 50.47408706319038
+    },
+    "kernel_robustness": {
+      "matern32_chi2_at_refined_freq": 37.64956892872069,
+      "matern32_reml_logml": 8195.859078877415,
+      "matern12": {
+        "reml_logml": 8174.441483204388,
+        "chi2_at_refined_freq": 45.24370426901752,
+        "efac": 0.9010117178206852,
+        "equad_ns": 25.249231845868042,
+        "amp_red_ns": 1054.3965414189518,
+        "tau_red_days": 295.84573055542586
+      },
+      "powerlaw_60mode": {
+        "reml_logml": 8188.883928327587,
+        "chi2_at_refined_freq": 39.66510893033746,
+        "efac": 0.8986171506617723,
+        "equad_ns": 16.120184034827865,
+        "amp_yr_ns": 104.7521550865135,
+        "gamma": 1.9142979992615088
+      }
+    },
+    "per_pulsar_parametric_gp_null": {
+      "n_nulls": 200,
+      "median": 11.81019266781534,
+      "p99": 21.515445550155107,
+      "max": 22.910331484341285
+    },
+    "per_pulsar_whitened_perm_null": {
+      "n_nulls": 200,
+      "median": 11.816407403407466,
+      "p99": 19.846132474468078,
+      "max": 25.436505248402675
+    },
+    "per_pulsar_phase_scrambled_ls_null": {
+      "n_nulls": 200,
+      "median": 13.640425452229954,
+      "p99": 28.86772457273923,
+      "max": 32.79305784268621
+    }
+  },
+  {
+    "pulsar": "J1923+2515",
+    "cand_freq_cpd": 0.014660913265458542,
+    "cand_period_days": 68.20857486115982,
+    "full_chi2_at_cand_freq": 4.047554380895066,
+    "full_amp_ns": 83.05227760320521,
+    "full_phase_rad": -1.2461447521375097,
+    "clean_spectrum_diagnostics": {
+      "mean_chi2": 1.6162377365059566,
+      "median_chi2": 1.272528994753543,
+      "frac_gt_10": 0.0,
+      "top5_peaks": [
+        {
+          "period_days": 31.106998511502816,
+          "chi2": 7.017504878886541
+        },
+        {
+          "period_days": 31.03328524488788,
+          "chi2": 6.717175099986267
+        },
+        {
+          "period_days": 79.3699780202587,
+          "chi2": 5.894335040647356
+        },
+        {
+          "period_days": 251.84704564120548,
+          "chi2": 5.718707374801744
+        },
+        {
+          "period_days": 75.69969001932189,
+          "chi2": 5.690210001067028
+        }
+      ]
+    },
+    "refined_peak": {
+      "refined_freq_cpd": 0.014050041879397769,
+      "refined_period_days": 71.1741650725146,
+      "refined_chi2": 4.321732468993119,
+      "refined_amp_ns": 83.58592318318102,
+      "venus_period_diff_pct": 68.32494511706018,
+      "venus_freq_diff_bins": 31.42947475384769
+    },
+    "whitened_normality": {
+      "excess_kurtosis": 7.118883315107446,
+      "max_abs_z": 5.311055224693838,
+      "n_epochs_gt_4sigma": 2
+    },
+    "jackknife": {
+      "drop_top_1": {
+        "chi2_at_cand_freq": 2.54736664410312,
+        "ls_max_chi2": 6.429349177233365
+      },
+      "drop_top_3": {
+        "chi2_at_cand_freq": 0.9921257075114299,
+        "ls_max_chi2": 6.688048797885429
+      },
+      "drop_top_5": {
+        "chi2_at_cand_freq": 1.0834678433202594,
+        "ls_max_chi2": 6.368884723423401
+      }
+    },
+    "chromatic_split": {
+      "freq_mhz_min": 424.8558953138189,
+      "freq_mhz_median": 1330.025704386248,
+      "freq_mhz_max": 1679.7607322247177,
+      "low_band": {
+        "n_epochs": 84,
+        "mean_freq_mhz": 535.6856741548697,
+        "chi2_at_cand_freq": 0.9049005002734937,
+        "amp_ns": 45.338076727678406,
+        "phase_rad": 0.17621304356858902
+      },
+      "high_band": {
+        "n_epochs": 85,
+        "mean_freq_mhz": 1459.5306038823824,
+        "chi2_at_cand_freq": 4.559011702653201,
+        "amp_ns": 96.84359210723339,
+        "phase_rad": -1.372452401654266
+      }
+    },
+    "time_split": {
+      "first_half": {
+        "n_epochs": 75,
+        "mjd_range": [
+          55791.09518197842,
+          57410.633575621854
+        ],
+        "chi2_at_cand_freq": 4.871239712875689,
+        "amp_ns": 135.6891017288178,
+        "phase_rad": -1.676523608288006
+      },
+      "second_half": {
+        "n_epochs": 94,
+        "mjd_range": [
+          57433.554408223026,
+          59065.10677531409
+        ],
+        "chi2_at_cand_freq": 2.0986876396548415,
+        "amp_ns": 77.0291529781937,
+        "phase_rad": -0.6772688534978938
+      }
+    },
+    "four_quarter_coherence": [
+      {
+        "quarter": "Q1",
+        "n_epochs": 32,
+        "mjd_range": [
+          55791.09518197842,
+          56609.59808056233
+        ],
+        "chi2_at_refined_freq": 1.6859520193014073,
+        "amp_ns": 211.88514211984682,
+        "phase_rad": -0.13757752008526264
+      },
+      {
+        "quarter": "Q2",
+        "n_epochs": 43,
+        "mjd_range": [
+          56609.59808056233,
+          57428.10097914626
+        ],
+        "chi2_at_refined_freq": 4.69407151042342,
+        "amp_ns": 99.16032756980654,
+        "phase_rad": -0.25446831232046735
+      },
+      {
+        "quarter": "Q3",
+        "n_epochs": 49,
+        "mjd_range": [
+          57428.10097914626,
+          58246.60387773017
+        ],
+        "chi2_at_refined_freq": 0.13811216588093142,
+        "amp_ns": 20.990341351941492,
+        "phase_rad": -2.175223534097256
+      },
+      {
+        "quarter": "Q4",
+        "n_epochs": 45,
+        "mjd_range": [
+          58246.60387773017,
+          59065.10677631409
+        ],
+        "chi2_at_refined_freq": 2.7874751619700717,
+        "amp_ns": 135.80913402117136,
+        "phase_rad": 0.6633647907844077
+      }
+    ],
+    "joint_reml_gain": {
+      "gp_only_logml": 2220.6596869837235,
+      "gp_plus_sinusoid_logml": 2222.8740007329293,
+      "delta_logml": 2.2143137492057576,
+      "two_delta_logml": 4.428627498411515
+    },
+    "kernel_robustness": {
+      "matern32_chi2_at_refined_freq": 4.321732468993119,
+      "matern32_reml_logml": 2220.6596869837235
+    },
+    "per_pulsar_parametric_gp_null": {
+      "n_nulls": 200,
+      "median": 10.726861858074015,
+      "p99": 19.19906734576029,
+      "max": 21.222420330115746
+    },
+    "per_pulsar_whitened_perm_null": {
+      "n_nulls": 200,
+      "median": 10.771756237074097,
+      "p99": 16.423213651746128,
+      "max": 19.06008806071733
+    },
+    "per_pulsar_phase_scrambled_ls_null": {
+      "n_nulls": 200,
+      "median": 10.162995509515131,
+      "p99": 16.010545619062857,
+      "max": 18.57281284898722
+    },
+    "per_pulsar_phase_scrambled_pulse_null": {
+      "n_nulls": 200,
+      "median": 12.029579694803655,
+      "p99": 19.701523310702367,
+      "max": 22.958120412682593
+    }
+  }
+]

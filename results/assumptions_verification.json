@@ -1,0 +1,66 @@
+{
+  "A1_cadence_aliasing_sidelobes": {
+    "main_peak_chi2": 7008.2513642287595,
+    "annual_sidelobe_chi2": 836.783332601135,
+    "sidelobe_to_main_ratio": 0.11939973170371879
+  },
+  "A2_ephemeris_harmonics_and_dipole": {
+    "unnotched_annual_chi2": 89.48836197031844,
+    "notched_annual_chi2": 16.215990285685876,
+    "off_notch_mars_dipole_chi2": 7241.116008123491,
+    "off_notch_mars_dipole_pval": 0.0,
+    "off_notch_mars_vetoed": true
+  },
+  "A3_dm_red_noise_leakage": {
+    "n_trials": 60,
+    "threshold_chi2": 20.0,
+    "white_noise_ls_fpr": 1.0,
+    "gp_gls_fpr": 0.0
+  },
+  "A4_binary_orbital_harmonics": {
+    "pb_days": 171.4,
+    "unnotched_comb_chi2": 38.93157238124746,
+    "unnotched_comb_min2_chi2": 1.0568512537841315,
+    "notched_comb_chi2": 13.480085798111624,
+    "notched_comb_min2_chi2": 5.279046770383495
+  },
+  "A5_naive_whitening_vs_exact_gls": {
+    "freq_cpd": 0.0012,
+    "exact_gp_gls_chi2": 124.8109375469049,
+    "naive_whitened_ls_chi2": 100.70331016041058,
+    "power_loss_ratio": 0.8068468368212162
+  },
+  "A6_gp_variance_absorption_saturation": [
+    {
+      "amp_over_sigma": 1.0,
+      "null_fitted_chi2": 37.29930600788108,
+      "theoretical_saturation_bound": 40.0,
+      "fitted_equad_over_sigma": 0.16109396814123153
+    },
+    {
+      "amp_over_sigma": 3.0,
+      "null_fitted_chi2": 97.39673033027995,
+      "theoretical_saturation_bound": 98.18181818181819,
+      "fitted_equad_over_sigma": 1.8193163797813032
+    },
+    {
+      "amp_over_sigma": 10.0,
+      "null_fitted_chi2": 116.69019798517964,
+      "theoretical_saturation_bound": 117.64705882352942,
+      "fitted_equad_over_sigma": 6.892019516528909
+    },
+    {
+      "amp_over_sigma": 30.0,
+      "null_fitted_chi2": 118.74523749077943,
+      "theoretical_saturation_bound": 119.73392461197338,
+      "fitted_equad_over_sigma": 20.804701102708357
+    }
+  ],
+  "A7_look_elsewhere_trials_factor": {
+    "n_null_trials": 80,
+    "single_trial_chi2_df2_median": 1.386294361119891,
+    "grid_max_median_chi2": 11.248865571471338,
+    "naive_uncorrected_pval_at_median_null": 0.003608609410354822,
+    "empirical_p99_chi2": 18.005105560855263
+  }
+}

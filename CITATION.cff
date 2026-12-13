@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software or these results, please cite this release."
+title: "Blind Search for Artificial Timing Modulations in the NANOGrav 15-Year Millisecond Pulsar Data Set"
+type: software
+authors:
+  - family-names: Pinho
+    given-names: Ricardo
+    orcid: "https://orcid.org/0009-0006-2744-2599"
+repository-code: "https://github.com/rpinho/nanograv-15yr-beacon-search-2026"
+license: CC-BY-4.0
+date-released: "2026-12-13"
+abstract: >-
+  A pre-registered, blinded search for artificial narrowband, harmonic-comb,
+  chirped, pulse-train, and prime-interval timing modulations across 67
+  millisecond pulsars in the NANOGrav 15-Year Data Set (v2.1.0), using
+  per-pulsar Gaussian Process red-noise whitening and cross-pulsar spatial
+  vetoes. Directed by Ricardo Pinho; analysis and independent blind CLEAN_ROOM
+  refereeing performed by AI agents; numbers reproduced bit-for-bit from a
+  fresh clone. Not externally peer-reviewed.
