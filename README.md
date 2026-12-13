@@ -1,5 +1,7 @@
 # Blind Search for Artificial Timing Modulations in the NANOGrav 15-Year Millisecond Pulsar Data Set
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25159356.svg)](https://doi.org/10.5281/zenodo.25159356)
+
 A pre-registered, blinded search for artificial narrowband, harmonic-comb, chirped, pulse-train, and prime-interval timing modulations across **67 millisecond pulsars** in the public [NANOGrav 15-Year Data Set (v2.1.0)](https://doi.org/10.5281/zenodo.16051178), using per-pulsar Gaussian Process (GP) red-noise whitening and cross-pulsar spatial-correlation vetoes (monopole clock, dipole ephemeris, and Hellings-Downs gravitational-wave backgrounds).
 
 > **AI-Assistance & Review Disclosure**: Directed by Ricardo Pinho; analysis and independent blind `CLEAN_ROOM` refereeing performed by AI agents; numbers reproduced bit-for-bit from a fresh clone. Not externally peer-reviewed.
@@ -61,8 +63,10 @@ bash scripts/download_nanograv15yr.sh
 
 ---
 
-## Credits & License
+## Credits, Citation & License
 
+- **Zenodo Archive (Permanent DOI)**: [`10.5281/zenodo.25159356`](https://doi.org/10.5281/zenodo.25159356) (Concept DOI: [`10.5281/zenodo.25159355`](https://doi.org/10.5281/zenodo.25159355)).
+- **Citation**: Pinho, R. (2026). *Blind Search for Artificial Timing Modulations in the NANOGrav 15-Year Millisecond Pulsar Data Set* (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25159356
 - **Upstream Data**: The NANOGrav Collaboration (Agazie et al. 2023, *ApJL*, 951, L9; Zenodo DOI `10.5281/zenodo.16051178`).
 - **Author**: Ricardo Pinho ([ORCID: 0009-0006-2744-2599](https://orcid.org/0009-0006-2744-2599)).
 - **License**: Code under MIT License; documentation and result artifacts under CC-BY-4.0 (see [`LICENSE`](LICENSE)).

@@ -4,6 +4,8 @@ All numbers below are verified directly against `results/controls_summary.json`,
 
 ## Attribution & Review Status
 - **Author**: Ricardo Pinho (ORCID `0009-0006-2744-2599`)
+- **GitHub Repository**: https://github.com/rpinho/nanograv-15yr-beacon-search-2026
+- **Zenodo DOI**: https://doi.org/10.5281/zenodo.25159356 (Concept DOI: `10.5281/zenodo.25159355`)
 - **AI-Assistance Disclosure**: Directed by Ricardo Pinho; analysis and independent blind `CLEAN_ROOM` refereeing performed by AI agents; numbers reproduced bit-for-bit from a fresh clone. Not externally peer-reviewed.
 - **Referee Status**: Blind `CLEAN_ROOM` R2 `VERDICT: ACCEPT` (`REFEREE_R2.md`, 0 FATAL, 0 MINOR remaining; `17/17` pytest passing; fresh-clone bit-for-bit exact match across all 67 pulsars).
 - **Upstream Data Credit**: NANOGrav 15-Year Data Set `v2.1.0` (Agazie et al. 2023, *ApJL*, 951, L9; Zenodo `10.5281/zenodo.16051178`, SHA-256 `91476bf20d4c8baa9f5ad39c6e114b581478a5a7e269876489cafc8f62c5708f`).

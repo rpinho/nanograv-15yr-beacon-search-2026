@@ -7,6 +7,8 @@ authors:
     given-names: Ricardo
     orcid: "https://orcid.org/0009-0006-2744-2599"
 repository-code: "https://github.com/rpinho/nanograv-15yr-beacon-search-2026"
+doi: "10.5281/zenodo.25159356"
+version: "1.0.0"
 license: CC-BY-4.0
 date-released: "2026-12-13"
 abstract: >-
